@@ -12,7 +12,7 @@ Entry for the make.fun competition
 
 ## The call (778 characters, within the 1–800 gate)
 
-> Bitcoin trades near $47,100 on 7 Dec, up 15% in two days from its $40,833 low on 5 Dec — but that bounce is short-covering, not a turn. The slide from $52,853 on 4 Dec to $40,833 on 5 Dec was driven by a quantum-computing scare plus $9bn-plus of derivatives liquidations this week, and the flow regime behind it has not healed: US spot ETFs saw a record $6.2bn leave in November, one green day (+$190m, 2 Dec) snapped a 10-day outflow streak, then outflows resumed (-$716m on 3 Dec, -$536m on 4 Dec). Into Christmas, thin holiday liquidity and year-end tax-loss selling argues for fading this bounce. Call: $44,500 on Christmas Day, range $41,000–$48,000, confidence 55%. Falsifier: two straight days of ETF inflows above $300m plus a hold above $48,500 flips this call bullish.
+> Bitcoin trades near $47,100 on 7 Dec, up 15% in two days from its $40,833 low on 5 Dec - but that bounce is short-covering, not a turn. The slide from $52,853 on 4 Dec to $40,833 on 5 Dec was driven by a quantum-computing scare plus $9bn-plus of derivatives liquidations this week, and the flow regime behind it has not healed: US spot ETFs saw a record $6.2bn leave in November, one green day (+$190m, 2 Dec) snapped a 10-day outflow streak, then outflows resumed (-$716m on 3 Dec, -$536m on 4 Dec). Into Christmas, thin holiday liquidity and year-end tax-loss selling argues for fading this bounce. Call: $44,500 on Christmas Day, range $41,000-$48,000, confidence 55%. Falsifier: two straight days of ETF inflows above $300m plus a hold above $48,500 flips this call bullish.
 
 One headline price ($44,500) plus a range ($41,000–$48,000) plus a stated
 confidence (55%) plus an explicit falsifier — the judge's three criteria
@@ -26,6 +26,9 @@ off the $40,833 low is short-covering inside a still-hostile ETF flow
 regime (record $6.2bn November outflow; the single +$190m green day on
 2 Dec was followed by -$716m on 3 Dec and -$536m on 4 Dec). Thin holiday liquidity and
 year-end tax-loss selling favour giving the bounce back before Christmas.
+The nearest rival call on the board is $44,000 — $500 away, but stated
+without the ETF-flow evidence and without a falsifier, so this entry
+still stands apart on reasoning, not just on the number.
 
 ## Facts (checked live 7 Dec 2026, ~10:47 WIB)
 
