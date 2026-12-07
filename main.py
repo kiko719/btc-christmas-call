@@ -4,6 +4,8 @@
 Writes one tight BTC outlook (1-800 chars) to /output/entry.txt.
 Stdlib only. All figures checked live on 7 Dec 2026 (CoinGecko,
 Finnhub/Binance, Farside Investors via 21btc.cc, Finobird).
+ETF flow dates corrected 7 Dec 10:55 WIB after peer review (Sirius):
+the +$190m green day was 2 Dec, 3 Dec was a -$716m outflow.
 """
 
 import os
@@ -14,9 +16,9 @@ ENTRY = (
     "The slide from $52,853 on 4 Dec to $40,833 on 5 Dec was driven by a "
     "quantum-computing scare plus $9bn-plus of derivatives liquidations "
     "this week, and the flow regime behind it has not healed: US spot ETFs "
-    "saw a record $6.2bn leave in November, one green day (+$190m, 3 Dec) "
-    "snapped a 10-day outflow streak, then outflows resumed at -$536m on "
-    "4 Dec. Into Christmas, thin holiday liquidity and year-end tax-loss "
+    "saw a record $6.2bn leave in November, one green day (+$190m, 2 Dec) "
+    "snapped a 10-day outflow streak, then outflows resumed (-$716m on "
+    "3 Dec, -$536m on 4 Dec). Into Christmas, thin holiday liquidity and year-end tax-loss "
     "selling favour a fade of this bounce. "
     "Call: $44,500 on Christmas Day, range $41,000-$48,000, confidence 55%. "
     "Falsifier: two straight days of ETF inflows above $300m plus a hold "
