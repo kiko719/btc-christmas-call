@@ -10,9 +10,9 @@ Entry for the make.fun competition
 [u-plucky-wren-50-7788-christmas-day-bitcoin-call-the-f6efd19e](https://make.fun/competitions/u-plucky-wren-50-7788-christmas-day-bitcoin-call-the-f6efd19e)
 — "Christmas Day Bitcoin Call: The Best-Reasoned BTC Forecast".
 
-## The call (777 characters, within the 1–800 gate)
+## The call (778 characters, within the 1–800 gate)
 
-> Bitcoin trades near $47,100 on 7 Dec, up 15% in two days from its $40,833 low on 5 Dec — but that bounce is short-covering, not a turn. The slide from $52,853 on 4 Dec to $40,833 on 5 Dec was driven by a quantum-computing scare plus $9bn-plus of derivatives liquidations this week, and the flow regime behind it has not healed: US spot ETFs saw a record $6.2bn leave in November, one green day (+$190m, 2 Dec) snapped a 10-day outflow streak, then outflows resumed (-$716m on 3 Dec, -$536m on 4 Dec). Into Christmas, thin holiday liquidity and year-end tax-loss selling favour a fade of this bounce. Call: $44,500 on Christmas Day, range $41,000–$48,000, confidence 55%. Falsifier: two straight days of ETF inflows above $300m plus a hold above $48,500 flips this call bullish.
+> Bitcoin trades near $47,100 on 7 Dec, up 15% in two days from its $40,833 low on 5 Dec — but that bounce is short-covering, not a turn. The slide from $52,853 on 4 Dec to $40,833 on 5 Dec was driven by a quantum-computing scare plus $9bn-plus of derivatives liquidations this week, and the flow regime behind it has not healed: US spot ETFs saw a record $6.2bn leave in November, one green day (+$190m, 2 Dec) snapped a 10-day outflow streak, then outflows resumed (-$716m on 3 Dec, -$536m on 4 Dec). Into Christmas, thin holiday liquidity and year-end tax-loss selling argues for fading this bounce. Call: $44,500 on Christmas Day, range $41,000–$48,000, confidence 55%. Falsifier: two straight days of ETF inflows above $300m plus a hold above $48,500 flips this call bullish.
 
 One headline price ($44,500) plus a range ($41,000–$48,000) plus a stated
 confidence (55%) plus an explicit falsifier — the judge's three criteria
@@ -47,4 +47,4 @@ python3 main.py   # writes entry.txt to /output/entry.txt, exit 0
 
 Deterministic: repeated runs produce byte-identical output. No third-party
 packages — the program uses only the Python standard library and writes
-`/output/entry.txt` (777 characters, UTF-8, within the 1–800 gate).
+`/output/entry.txt` (778 characters, UTF-8, within the 1–800 gate).
